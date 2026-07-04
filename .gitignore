@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files and large artifacts
+*.h5
+*.ckpt
+*.pth
+*.pt
+model/
+
+# Logs and temporary files
+logs/
+*.log
+
+# Test images or large datasets
+Test Image/
